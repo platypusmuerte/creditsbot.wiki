@@ -15,6 +15,10 @@ http://localhost:PORT/get/chatters/USERNAME
 ```
 http://localhost:PORT/get/giftsubs/USERNAME
 ```
+### Hosts
+```
+http://localhost:PORT/get/hosts/USERNAME
+```
 ### Raids
 ```
 http://localhost:PORT/get/raids/USERNAME
