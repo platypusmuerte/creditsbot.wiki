@@ -8,6 +8,8 @@ The templates will be generated when the app is 1st run. They are located in /te
 
 If you delete 1 of these files, the app will re-create the file the next time it starts.
 
+**Not all template sections are required to show the credits, just the ones you want**
+
 ## Overlay
 The overlay is build using the contents of the template files, when page loads.
 
