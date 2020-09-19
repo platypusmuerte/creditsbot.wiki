@@ -8,7 +8,9 @@ Just run the app, and setup the events in your stream bot to send data. When you
 The default location of the overlay and app is http://localhost:3022.
 
 ## Common Topics
-* [[CLI Options|CLI-Options]]
-* [[User Options|user-Options]]
-* [[Adding Users|Add-Users]]
-* [[Removing Users|Remove-Users]]
+* [[The overlay|Overlay]]
+* [[Adding users|Add-Users]]
+* [[Show user data in chat|Get-user-Info]]
+* [[Removing users|Remove-Users]]
+* [[User options|user-Options]]
+* [[CLI options|CLI-Options]]
