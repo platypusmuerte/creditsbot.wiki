@@ -25,5 +25,25 @@ For example the section that only shows the users name in a section titled Bits
 * bits_name.html
 * bits_name_wrapper.html
 
-## Credits Sections
+## Credits Sections and How to Re-arrange Them
 The credits, or final output, is made of groups of sections. You can alter the order of these sections to suit yourself.
+
+A section that has no users when the credits are run, will be hidden/removed and not shown in the overlay.
+
+A section is a set of divs. This is the follows section for example
+```
+    <!-- follows_name section -->
+    <div id="section_follows_name" class="creditSection">
+	<div class="sectionTitleWrapper">
+		<div class="sectionTitle">Todays Follows</div>
+	</div>
+	<div class="followsWrapper">
+		<div class="name">testuser1</div>
+	<div class="dividerWrapper">
+		<div class="divider"></div>
+	</div>
+    </div>
+    <!-- end follows_name section -->
+```
+
+To change the order of your credits sections, just cut/paste an entire section in a different location in the HTML page.
