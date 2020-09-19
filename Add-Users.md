@@ -1,7 +1,5 @@
 The following events can be used to add to the credits. When the event occurs, send a web request to the following URLs
 
-The default port is 3022.
-
 Each time an add occurs, it is added to the current session, and the historical data as well.
 
 ### Bans
