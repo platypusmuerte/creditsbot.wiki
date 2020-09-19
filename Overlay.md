@@ -55,3 +55,16 @@ A section is a set of divs. This is the follows section for example
 ```
 
 To change the order of your credits sections, just cut/paste an entire section in a different location in the HTML page.
+
+## Scroll Speed
+You can tweak the calculations done for scroll speed in /templates/_credits.html.
+
+There is a variable to slightly adjust the scroll speed without touching the super scientific quantum calibration done by my mathematicians:
+**SCROLL_SPEED_TWEAK**
+
+## Looping Credits
+Lets face it, some people like it to just play in a loop. Nothing wrong with that.
+
+You can tweak that setting in /templates/_credits.html.
+
+Set **REPLAY** to true.
