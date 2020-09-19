@@ -24,3 +24,6 @@ Each template uses tokens to replace with data when created.
 For example the section that only shows the users name in a section titled Bits
 * bits_name.html
 * bits_name_wrapper.html
+
+## Credits Sections
+The credits, or final output, is made of groups of sections. You can alter the order of these sections to suit yourself.
