@@ -38,7 +38,8 @@ A section is a set of divs. This is the follows section for example
 		<div class="sectionTitle">Todays Follows</div>
 	</div>
 	<div class="followsWrapper">
-		<div class="name">testuser1</div>
+		<div class="name">{{name}}</div>
+        </div>
 	<div class="dividerWrapper">
 		<div class="divider"></div>
 	</div>
