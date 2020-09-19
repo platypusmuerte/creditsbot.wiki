@@ -26,7 +26,9 @@ For example the section that only shows the users name in a section titled Bits
 * bits_name_wrapper.html
 
 You can edit each template to suit your needs. The only requirement for a section to show up, is the name section
-```<div class"name">{{name}}</div>```
+```
+<div class"name">{{name}}</div>
+```
 
 ## Credits Sections and How to Re-arrange Them
 The credits, or final output, is made of groups of sections. You can alter the order of these sections to suit yourself.
