@@ -2,6 +2,7 @@ The overlay can be viewed at
 ```
 http://localhost:PORT/credits
 ```
+Its just HTML, CSS, and JS so feel free to customize it to suit your needs.
 
 ## Setup
 The templates will be generated when the app is 1st run. They are located in /templates.
