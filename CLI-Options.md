@@ -6,6 +6,7 @@ The app allows for a few custom parameters via the command line.
 
 ### Prevent previous session from being wiped at startup
 > ./PlatysCreditsBot_x.x.x.exe -d true
+
 > ./PlatysCreditsBot_x.x.x.exe --dirty true
 
 ### Get the version
