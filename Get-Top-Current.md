@@ -15,6 +15,10 @@ Chatters
 ```
 http://localhost:PORT/to10/chatters
 ```
+Donos
+```
+http://localhost:PORT/to10/donos
+```
 Sub Gifters
 ```
 http://localhost:PORT/to10/giftsubs
@@ -31,6 +35,10 @@ http://localhost:PORT/top5/channelpoints
 Chatters
 ```
 http://localhost:PORT/top5/chatters
+```
+Donos
+```
+http://localhost:PORT/to10/donos
 ```
 Sub Gifters
 ```
