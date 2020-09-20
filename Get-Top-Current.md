@@ -38,7 +38,7 @@ http://localhost:PORT/top5/chatters
 ```
 Donos
 ```
-http://localhost:PORT/to10/donos
+http://localhost:PORT/to5/donos
 ```
 Sub Gifters
 ```
