@@ -7,7 +7,6 @@ In Development
 * Patreon
 * Donos
 * VIPs
-* Resubs
 * Export all data to file
 * Import data from JSON
 
