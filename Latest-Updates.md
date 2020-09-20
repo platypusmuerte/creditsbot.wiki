@@ -3,10 +3,12 @@ Ready
 * Username blacklist
 * Patreon
 * Donos
+* VIPs
+* Credits are no longer By Felecia, but we are saying Bye Felecia now
+* Credits become visible sooner
 
 In Development
 * Streamloots
-* VIPs
 * Export all data to file
 * Import data from JSON
 
