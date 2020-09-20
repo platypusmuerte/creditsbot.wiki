@@ -1,16 +1,14 @@
 ## Next Version
 Ready
-* Username blacklist
-* Patreon
-* Donos
-* VIPs
-* Credits are no longer By Felecia, but we are saying Bye Felecia now
-* Credits become visible sooner
+* working on it
 
 In Development
 * Streamloots
 * Export all data to file
 * Import data from JSON
+
+## v1.1.0
+See summary for [[v1.1.0||v1.1.0]]
 
 ## 1.0.0
 Released version 1 for testing
