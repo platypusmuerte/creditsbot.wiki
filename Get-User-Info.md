@@ -11,6 +11,10 @@ http://localhost:PORT/get/channelpoints/USERNAME
 ```
 http://localhost:PORT/get/chatters/USERNAME
 ```
+### Donos
+```
+http://localhost:PORT/get/donos/USERNAME
+```
 ### Gift Subs
 ```
 http://localhost:PORT/get/giftsubs/USERNAME
