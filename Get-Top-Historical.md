@@ -11,9 +11,9 @@ Channel Points
 ```
 http://localhost:PORT/to10/hchannelpoints
 ```
-Chatters
+Donos
 ```
-http://localhost:PORT/to10/hchatters
+http://localhost:PORT/to10/hdonos
 ```
 Sub Gifters
 ```
@@ -28,9 +28,9 @@ Channel Points
 ```
 http://localhost:PORT/top5/hchannelpoints
 ```
-Chatters
+Donos
 ```
-http://localhost:PORT/top5/hchatters
+http://localhost:PORT/top5/hdonos
 ```
 Sub Gifters
 ```
