@@ -7,6 +7,10 @@ http://localhost:PORT/get/hbits/USERNAME
 ```
 http://localhost:PORT/get/hchannelpoints/USERNAME
 ```
+### Donos
+```
+http://localhost:PORT/get/hdonos/USERNAME
+```
 ### Gift Subs
 ```
 http://localhost:PORT/get/hgiftsubs/USERNAME
