@@ -22,6 +22,11 @@ A viewer chatted
 ```
 http://localhost:PORT/add/chatters/USERNAME/1
 ```
+### Dono
+A viewer donated
+```
+http://localhost:PORT/add/donos/USERNAME/AMOUNT
+```
 ### Follow
 A viewer followed
 ```
