@@ -1,5 +1,7 @@
 ## Next Version
+Ready
 * Username blacklist
+In Development
 * Streamloots
 * Patreon
 * Donos
