@@ -18,7 +18,6 @@ Available keys:
 * hraids
 * hsubs
 
-### Chatters
 ```
 http://localhost:PORT/getall/KEY
 ```
