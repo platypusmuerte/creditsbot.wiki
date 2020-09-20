@@ -30,6 +30,7 @@ This is a full list of the available params and their default values:
 	SECTION_GIFTSUBS_NAME: "Many Thanks For The Gift Subs",
 	SECTION_HOSTS_NAME: "Todays Stream Was Hosted By",
 	SECTION_MODS_NAME: "Todays Moderators",
+	SECTION_PATREONS_NAME: "New Patrons",
 	SECTION_RAIDS_NAME: "The Raids",
 	SECTION_SUBS_NAME: "New and Renewing Subs",
 	SECTION_BITS_NAME_AMOUNT: "Bits and Who Spent Them",
