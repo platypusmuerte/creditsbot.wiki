@@ -4,6 +4,7 @@ Available keys:
 * bans
 * bits
 * channelpoints
+* donos
 * chatters
 * follows
 * giftsubs
