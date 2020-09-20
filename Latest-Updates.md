@@ -1,9 +1,8 @@
 ## Next Version
 Ready
-* working on it
+* Return 0 instead of not found for queries
 
 In Progress
-* Return 0 instead of not found for queries
 * Streamloots
 * Export all data to file
 * Import data from JSON
