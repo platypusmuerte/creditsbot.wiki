@@ -42,6 +42,11 @@ A viewer who is a moderator spoke, so add them to the credits to show they were 
 ```
 http://localhost:PORT/add/mods/USERNAME/1
 ```
+### New Patron
+Gained a new Patron
+```
+http://localhost:PORT/add/patreons/USERNAME/1
+```
 ### Raid
 A viewer raided you
 ```
