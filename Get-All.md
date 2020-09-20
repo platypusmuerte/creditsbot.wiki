@@ -9,6 +9,7 @@ Available keys:
 * giftsubs
 * hosts
 * mods
+* patreons
 * raids
 * subs
 * hbits
