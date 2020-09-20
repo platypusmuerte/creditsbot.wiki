@@ -3,6 +3,7 @@ Ready
 * working on it
 
 In Progress
+* Return 0 instead of not found for queries
 * Streamloots
 * Export all data to file
 * Import data from JSON
