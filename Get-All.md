@@ -1,3 +1,24 @@
-You can also retrieve all data for various reasons, using the following URLs:
+You can also retrieve all data from each as JSON.
 
-Will update soon
+Available keys:
+* bans
+* bits
+* channelpoints
+* chatters
+* follows
+* giftsubs
+* hosts
+* mods
+* raids
+* subs
+* hbits
+* hchannelpoints
+* hgiftsubs
+* hhosts
+* hraids
+* hsubs
+
+### Chatters
+```
+http://localhost:PORT/getall/KEY
+```
