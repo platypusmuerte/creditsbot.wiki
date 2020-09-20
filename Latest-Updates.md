@@ -8,6 +8,8 @@ In Progress
 * Export all data to file
 * Import data from JSON
 
+If you want the current dev version, clone the repo, npm install, npm run start, npm run test. Then you will have a latest version with test data.
+
 ## v1.1.0
 * Spelling corrections
 * Credits start moving sooner
