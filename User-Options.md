@@ -11,7 +11,11 @@ In the file, there **MUST** be a "[CONFIG]" section, and keys are uppercase.
 PORT=3333
 DIRTY=true
 ```
-
+## Blacklisting A User
+You can prevent a username from being added (your bot account for example) using this config option. Add names separated by commas.
+```
+BLACKLIST="platys_bot,another_botname"
+```
 ## Credits Section Text Defaults
 If you want to override the default text for sections when the credit templates are created, you can set them here. This can save you time editing the HTML template if you delete the templates directory for any reason.
 
