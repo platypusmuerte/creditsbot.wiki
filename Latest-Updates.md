@@ -2,7 +2,7 @@
 Ready
 * working on it
 
-In Development
+In Progress
 * Streamloots
 * Export all data to file
 * Import data from JSON
