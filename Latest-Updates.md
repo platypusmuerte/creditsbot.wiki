@@ -1,11 +1,11 @@
 ## Next Version
 Ready
 * Username blacklist
+* Patreon
+* Donos
 
 In Development
 * Streamloots
-* Patreon
-* Donos
 * VIPs
 * Export all data to file
 * Import data from JSON
