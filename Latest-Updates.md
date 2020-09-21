@@ -10,7 +10,7 @@ If you want the current dev version, clone the repo, npm install, npm run start,
 ## v1.2.3
 * Added _default.html
 
-See details here: [[v1.2.2|v1.2.3]]
+See details here: [[v1.2.3|v1.2.3]]
 
 ## v1.2.2
 * StreamLoots Top 10 and Top 5 cards
