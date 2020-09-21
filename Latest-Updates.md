@@ -3,6 +3,7 @@ Ready
 * More soon
 
 In Progress
+* More example html/css variations
 * Export all data to file
 * Import data from JSON
 
