@@ -1,6 +1,6 @@
 ## Next Version
 Ready
-* More soon
+* User content dir for adding local files to html page
 
 In Progress
 * More example html/css variations
