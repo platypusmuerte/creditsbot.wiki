@@ -8,6 +8,12 @@ In Progress
 * Import data from JSON
 
 If you want the current dev version, clone the repo, npm install, npm run start, npm run test. Then you will have a latest version with test data.
+## v1.2.5
+* Template updates
+* Footer addition
+
+See details here: [[v1.2.5|v1.2.5]]
+
 ## v1.2.4
 * User content directory
 * Fixed issues with _default.html
