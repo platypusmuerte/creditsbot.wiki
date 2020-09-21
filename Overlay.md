@@ -24,6 +24,9 @@ Each template uses tokens to replace with data when created.
 * {{{amount}}} - The amount related to the viewer data type
 * {{{total}}} - The amount related to the viewer data type for all time (historical)
 
+The StreamLoots template uses a token for the card URL
+* {{{card}}}
+
 For example the section that only shows the users name in a section titled Bits
 * bits_name.html
 * bits_name_wrapper.html
