@@ -12,6 +12,7 @@ Available keys:
 * mods
 * patreons
 * raids
+* streamloots
 * subs
 * hbits
 * hchannelpoints
