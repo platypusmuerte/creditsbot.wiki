@@ -11,13 +11,15 @@ The templates will be generated when the app is 1st run. They are located in /te
 
 If you delete 1 of these files, the app will re-create the file the next time it starts.
 
-The **_credits.html** file file is where you should make and HTML edits to the credits. You can easily add or remove HTML from this as wanted.
+**_user.html** and **_user.css**
+These are your files. They will initially be created if they don't exist. After that, they are not altered by the app.
 
-The **_default.html** file is overwritten every time the app starts, to prevent overwriting your altered _credits.html file.
+These are used to create the credits. The _user.css file is applied after the _default.css file, so you get all new updates, but your CSS customizations are untouched.
 
-The **_credits.css** file holds all the default CSS for the credits.
+**_default.html** and **_default.css**
+These are always created when the app starts, and overwrites them each time. They are always current will the latest HTML and CSS.
 
-The **_user.css** file is where you should make any edits/overrides to CSS so future updates don't overwrite your CSS.
+After an update, you can see the new content in the _default files, and decide if you want to add any changes to your _user files.
 
 ## Tokens
 These are all the available tokens to use in the HTML content
