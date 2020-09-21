@@ -20,3 +20,6 @@ You can download it [here](http://platypusmuerte.com/PlatysCreditsBot_1.2.3.zip)
 
 ## Join Our Discord
 Join the [Discord](https://discord.gg/MJfvjXb)
+
+
+Or pop by when I am [streaming](https://twitch.tv/platypusmuerte), and say hi!
