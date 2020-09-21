@@ -9,6 +9,10 @@ In Progress
 * Import data from JSON
 
 If you want the current dev version, clone the repo, npm install, npm run start, npm run test. Then you will have a latest version with test data.
+## v1.2.0
+* StreamLoots Top 10 and Top 5 cards
+* Test Data
+* Return 0 when user not found
 
 ## v1.1.0
 * Spelling corrections
