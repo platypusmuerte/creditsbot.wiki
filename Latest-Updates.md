@@ -1,18 +1,19 @@
 ## Next Version
 Ready
-* Return 0 instead of not found for queries
-* StreamLoots
-* Easily add/remove test data
+* More soon
 
 In Progress
 * Export all data to file
 * Import data from JSON
 
 If you want the current dev version, clone the repo, npm install, npm run start, npm run test. Then you will have a latest version with test data.
-## v1.2.0
+
+## v1.2.2
 * StreamLoots Top 10 and Top 5 cards
 * Test Data
 * Return 0 when user not found
+
+See details here: [[v1.2.2|v1.2.2]]
 
 ## v1.1.0
 * Spelling corrections
