@@ -74,5 +74,9 @@ This is a full list of the available params and their default values:
 	SECTION_HGIFTSUBS_TOP5H: "Overall Top 5 Sub Gifters",
 	SECTION_HHOSTS_TOP5H: "Overall Top 5 Hosts",
 	SECTION_HRAIDS_TOP5H: "Overall Top 5 Raiders",
-	SECTION_HSUBS_TOP5H: "overall Top 5 Subscribers"
+	SECTION_HSUBS_TOP5H: "overall Top 5 Subscribers",
+	SECTION_STREAMLOOTS_TOP5_CARDS: "Top 5 StreamLoots Cards",
+	SECTION_STREAMLOOTS_TOP10_CARDS: "Top 10 StreamLoots Cards",
+	SECTION_HSTREAMLOOTS_TOP5H_CARDS: "Overall Top 5 StreamLoots Cards",
+	SECTION_HSTREAMLOOTS_TOP10H_CARDS: "Overall Top 10 StreamLoots Cards",
 ```
