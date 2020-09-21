@@ -57,6 +57,12 @@ A viewer raided you
 ```
 http://localhost:PORT/add/raids/USERNAME/AMOUNT
 ```
+### StreamLoots
+A viewer played a StreamLoots card.
+```
+http://localhost:PORT/add/streamloots/USERNAME/1/?card=CARDURL
+
+```
 ### Subscribed
 A viewer subscribed
 ```
