@@ -16,7 +16,7 @@ The default location of the overlay and app is http://localhost:3022.
 * [[CLI options|CLI-Options]]
 
 ## Download
-You can download it [here](http://platypusmuerte.com/PlatysCreditsBot_1.2.3.zip)
+You can download it [here](http://platypusmuerte.com/PlatysCreditsBot_1.2.4.zip)
 
 ## Join Our Discord
 Join the [Discord](https://discord.gg/MJfvjXb)
