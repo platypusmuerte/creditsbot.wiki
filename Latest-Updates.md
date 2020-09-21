@@ -1,6 +1,6 @@
 ## Next Version
 Ready
-* User content dir for adding local files to html page
+* Thinking on it
 
 In Progress
 * More example html/css variations
@@ -8,6 +8,12 @@ In Progress
 * Import data from JSON
 
 If you want the current dev version, clone the repo, npm install, npm run start, npm run test. Then you will have a latest version with test data.
+## v1.2.4
+* User content directory
+* Fixed issues with _default.html
+
+See details here: [[v1.2.4|v1.2.4]]
+
 ## v1.2.3
 * Added _default.html
 
