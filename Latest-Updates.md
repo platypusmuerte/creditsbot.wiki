@@ -1,9 +1,10 @@
 ## Next Version
 Ready
 * Return 0 instead of not found for queries
+* StreamLoots
+* Easily add/remove test data
 
 In Progress
-* Streamloots
 * Export all data to file
 * Import data from JSON
 
