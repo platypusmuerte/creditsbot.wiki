@@ -5,19 +5,19 @@ Calling one of these URLs will return "name: amount, name: amount, ...". This co
 ## Top 10 Historical Users
 Bits
 ```
-http://localhost:PORT/to10/hbits
+http://localhost:PORT/top10/hbits
 ```
 Channel Points
 ```
-http://localhost:PORT/to10/hchannelpoints
+http://localhost:PORT/top10/hchannelpoints
 ```
 Donos
 ```
-http://localhost:PORT/to10/hdonos
+http://localhost:PORT/top10/hdonos
 ```
 Sub Gifters
 ```
-http://localhost:PORT/to10/hgiftsubs
+http://localhost:PORT/top10/hgiftsubs
 ```
 ## Top 5 Historical Users
 Bits
