@@ -1,9 +1,6 @@
-## Getting Started
-* Page Name
-* Page Name
-* Page Name
-* Page Name
-## Section Name
-* Page Name
-* Page Name
-* Page Name
+## Home
+* [[Getting Started||Getting Started]]
+## Stream Bots
+* [[Firebot||Using-Firebot]]
+* [[Mix It Up||Using Mix-It-Up]]
+* [[Other||Using-Other-Bots]]
