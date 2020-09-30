@@ -18,3 +18,9 @@
 * [[Sections||Template-Sections]]
 * [[Settings||Credits-Settings]]
 * [[Sort||Sort-Section-Order]]
+## Advanced
+* [[Databases and Keys||Databases-And-Keys]]
+* [[API URLs||API-URLs]]
+* [[Template Tokens||All-Template-Tokens]]
+* [[Change Port||CLI-Options]]
+* [[CLI Options||CLI-Options]]
