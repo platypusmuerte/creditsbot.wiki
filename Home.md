@@ -34,7 +34,7 @@ Visit [http://localhost:3022/ui/](http://localhost:3022/ui/) to start using it, 
 ## Stream Overlay
 Ok cool, now how do you see it in stream?
 
-Easy, just add this source to your scene [http://localhost:3022/ui/](http://localhost:3022/ui/) in OBS, SLOBS, xSplit, *OBS, or whatever software you use to stream.
+Easy, just add this source to your scene [http://localhost:3022/credits](http://localhost:3022/credits) in OBS, SLOBS, xSplit, *OBS, or whatever software you use to stream.
 
 Sorry I don't think this works with Mixer. . .
 
