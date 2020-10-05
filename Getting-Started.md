@@ -15,6 +15,8 @@ It does not require a specific stream bot, but instead lets you send messages to
 ### Download It
 Version 2.1.0 (beta-ish) is available [here](http://platypusmuerte.com/PlatysCreditsBot_2.1.0.zip).
 
+Extract it to a folder, run the exe, and visit [http://localhost:3022/ui/](http://localhost:3022/ui/).
+
 This version has an entire UI and is a lot easier to use. I suggest starting here.
 ### Build Your Own
 Feel free to clone the repository, and dig around, make changes, and customize it as much as you want.
