@@ -3,6 +3,7 @@
 * [[Stream Events|Stream-Events]]
 * [[Viewer Commands|Viewer-Commands]]
 * [[Overlay|The-Overlay]]
+* [[Screenshots|Screenshots]]
 ## Tips & Tricks
 * [[Alternating Title Icons|Alternating-Title-Icons]]
 ## Data
