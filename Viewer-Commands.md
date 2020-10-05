@@ -1,8 +1,8 @@
 ## User Data For Current Stream or Historical
-Create a command in your chat bot, have it call `http://localhost:(YOURPORT)/:key/(username)` and it will respond with that users count for that database.
+Create a command in your chat bot, have it call `http://localhost:3022/:key/(username)` and it will respond with that users count for that database.
 
-Example: !myBits -> `http://localhost:(YOURPORT)/bits/platypusmuerte`  
-Example: !allMyBits -> `http://localhost:(YOURPORT)/hbits/platypusmuerte`
+Example: !myBits -> `http://localhost:3022/bits/platypusmuerte`  
+Example: !allMyBits -> `http://localhost:3022/hbits/platypusmuerte`
 
 See [[Databases and Keys|Databases-And-Keys]] for a list of databse keys.
 
