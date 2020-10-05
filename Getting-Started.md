@@ -23,3 +23,6 @@ Feel free to clone the repository, and dig around, make changes, and customize i
 * npm run start
 
 Seriously, have fun poking around in it and use it as you see fit. No restrictions.
+
+## Start Setting Things Up
+Visit [http://localhost:3022/ui/](http://localhost:3022/ui/) to start using it, and get things setup. It works out of the box, but will not have your own awesome colors and things.
