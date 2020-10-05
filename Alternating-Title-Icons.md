@@ -39,4 +39,4 @@ Head over to *Template -> Custom CSS* and add the following CSS:
 ```
 
 ## Results
-![](https://cdn.discordapp.com/attachments/762503774744608820/762731891651641354/unknown.png)
+[[/assets/images/title_icons_example.png|Title Icons]]
