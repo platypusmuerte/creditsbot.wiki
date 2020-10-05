@@ -1,0 +1,25 @@
+Welcome to Platys Credits Bot Wiki
+
+## What Is This Thing?
+This is a little app that sits off to the side, and stores event data from your stream to show as a credits roll at the end.
+
+It does not require a specific stream bot, but instead lets you send messages to it your current stream bot. As long as it can send web requests, it should work just fine.
+
+## Features
+* Set credits colors, fonts, CSS, and HTML and save it as a theme.
+* Easily switch between themes to run credits
+* Collect info for things like bits, channel points, StreamLoots, subs, gifted subs, hosts, raids, and many more
+* It saves historical data from stream to stream, but clears the current streams session each time it starts. So your viewers can see who did what today vs overall
+
+## How To Get It
+### Download It
+Version 2.1.0 (beta-ish) is available [here](http://platypusmuerte.com/PlatysCreditsBot_2.1.0.zip).
+
+This version has an entire UI and is a lot easier to use. I suggest starting here.
+### Build Your Own
+Feel free to clone the repository, and dig around, make changes, and customize it as much as you want.
+* Clone the repo
+* npm install
+* npm run start
+
+Seriously, have fun poking around in it and use it as you see fit. No restrictions.
