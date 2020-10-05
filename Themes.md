@@ -3,6 +3,8 @@ Create, edit, duplicate themes.
 
 A theme is a collection of settings related to the credits. If you want to have different credit sections, colors, etc for different occasions. Themes are where you start.
 
+Simply change the active theme by changing the drop down and re-running the credits. Done.
+
 ## Sharing Is Caring
 If you like helping other streamers, and created a template look and feel for their stream, you can send them your theme files, and they can instantly enjoy your hard work without the setup time.
 
