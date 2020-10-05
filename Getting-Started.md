@@ -5,6 +5,8 @@ This is a little app that sits off to the side, and stores event data from your 
 
 It does not require a specific stream bot, but instead lets you send messages to it your current stream bot. As long as it can send web requests, it should work just fine.
 
+See [[some screenshots|screenshots]]
+
 ## Features
 * Set credits colors, fonts, CSS, and HTML and save it as a theme.
 * Easily switch between themes to run credits
