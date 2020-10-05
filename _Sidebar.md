@@ -6,6 +6,7 @@
 * [[Screenshots|Screenshots]]
 ## Tips & Tricks
 * [[Alternating Title Icons|Alternating-Title-Icons]]
+* [[Animated Fog|Animated-Fog]]
 ## Data
 * [[Backups|Backups]]
 * [[Blacklist|Using-The-Blacklist]]
