@@ -9,11 +9,13 @@
 ## Template
 * [[Colors|Template-Colors]]
 * [[Custom CSS|Custom-CSS]]
+* [[Default CSS|Default-CSS]]
 * [[Includes|Include-CSS-And-JS]]
 * [[Main Page|Edit-The-Main-Template]]
 * [[Sections|Template-Sections]]
 * [[Settings|Credits-Settings]]
 * [[Sort|Sort-Section-Order]]
+* [[Themes|Themes]]
 ## Advanced
 * [[Databases and Keys|Databases-And-Keys]]
 * [[API URLs|API-URLs]]
