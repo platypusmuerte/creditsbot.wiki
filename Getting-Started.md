@@ -40,8 +40,8 @@ Join the [Discord](https://discord.gg/MJfvjXb)
 
 Or pop by when I am [streaming](https://twitch.tv/platypusmuerte), and say hi!
 
-## Awesome Streamers Who Use and Help Me Test Things Out
-* [BallzzPTA](https://twitch.tv/BallzzPTA)
-* [GamerSaSsS](https://twitch.tv/GamerSaSsS)
+## Awesome Streamers Who Help Me Test Things Out
+* [https://twitch.tv/BallzzPTA](https://twitch.tv/BallzzPTA)
+* [https://twitch.tv/GamerSaSsS](https://twitch.tv/GamerSaSsS)
 
 I'd LOVE to see what you do with your credits. Let me know!
