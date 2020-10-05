@@ -18,3 +18,8 @@ In there, are folders with unique names. Until I make it easier, if you right cl
 Zip up your themes template files (only the ones inside the /data/themes/123456789 folder) and send them to your friend.
 
 They can unzip them into their new template folder, using the same method you did above to figure out which folder it is. I know, this will be easier soon.....
+
+## Delete A Theme
+Sorry, themes are forever. Prevented from deletion by strong forces within the realm of the Platyverse.
+
+No, really, dont delete them manually in the file browser... I will have a delete button soon. Promise.
