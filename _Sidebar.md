@@ -1,5 +1,7 @@
 ## Home
 * [[Getting Started|Getting-Started]]
+* [[Stream Events|Stream-Events]]
+* [[Viewer Commands|Viewer-Commands]]
 ## Data
 * [[Backups|Backups]]
 * [[Blacklist|Using-The-Blacklist]]
