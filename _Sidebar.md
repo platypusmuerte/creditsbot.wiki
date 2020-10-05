@@ -1,5 +1,5 @@
 ## Home
-* [[Getting Started||Getting Started]]
+* [[Getting Started||Getting-Started]]
 ## Use With Stream Bots
 * [[Firebot||Using-Firebot]]
 * [[Mix It Up||Using Mix-It-Up]]
