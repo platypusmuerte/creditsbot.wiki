@@ -1,5 +1,5 @@
 ## Home
-* [[Getting Started|Getting-Started]]
+* [[Getting Started|Home]]
 * [[Stream Events|Stream-Events]]
 * [[Viewer Commands|Viewer-Commands]]
 ## Data
