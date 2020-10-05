@@ -1,5 +1,5 @@
 ## Data Keys
-The databases are referenced by keys when making calls from bots.
+The databases are referenced by keys when making calls from bots.  
 The values below reference URLs that contain :key in them
 ## Per Session Databases
 * bans
