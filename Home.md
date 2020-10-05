@@ -1,30 +1,51 @@
-Welcome to the creditsbot wiki!
+Welcome to Platys Credits Bot Wiki
 
-## Usage
-The app will wipe the previous sessions data each time it starts. To prevent this see [[CLI Options|CLI-Options]] or [[User Options|User-Options]].
+## What Is This Thing?
+This is a little app that sits off to the side, and stores event data from your stream to show as a credits roll at the end.
 
-Just run the app, and setup the events in your stream bot to send data. When you are ready to roll the credits, show the source in your streaming software (OBS or xSplit etc) and thats it.
+It does not require a specific stream bot, but instead lets you send messages to it your current stream bot. As long as it can send web requests, it should work just fine.
 
-The default location of the overlay and app is http://localhost:3022.
+See [[some screenshots|screenshots]]
 
-## Common Topics
-* [[The overlay|Overlay]]
-* [[Adding users|Add-Users]]
-* [[Show user data in chat|Get-user-Info]]
-* [[Removing users|Remove-Users]]
-* [[User options|user-Options]]
-* [[CLI options|CLI-Options]]
+## Features
+* Set credits colors, fonts, CSS, and HTML and save it as a theme.
+* Easily switch between themes to run credits
+* Collect info for things like bits, channel points, StreamLoots, subs, gifted subs, hosts, raids, and many more
+* It saves historical data from stream to stream, but clears the current streams session each time it starts. So your viewers can see who did what today vs overall
 
-## Download
-You can download it [here](http://platypusmuerte.com/PlatysCreditsBot_1.2.5.zip)
+## How To Get It
+### Download It
+Version 2.1.0 (beta-ish) is available [here](http://platypusmuerte.com/PlatysCreditsBot_2.1.0.zip).
 
-## Version 2.1.0 Beta
-This is still being tested, but if you are brave....
-Docs to come. Load http://localhost:3022/ui/ to see whats going on.
-You can download it [here](http://platypusmuerte.com/PlatysCreditsBot_2.1.0.zip)
+Extract it to a folder, run the exe, and visit [http://localhost:3022/ui/](http://localhost:3022/ui/).
+
+This version has an entire UI and is a lot easier to use. I suggest starting here.
+### Build Your Own
+Feel free to clone the repository, and dig around, make changes, and customize it as much as you want.
+* Clone the repo
+* npm install
+* npm run start
+
+Seriously, have fun poking around in it and use it as you see fit. No restrictions.
+
+## Start Setting Things Up
+Visit [http://localhost:3022/ui/](http://localhost:3022/ui/) to start using it, and get things setup. It works out of the box, but will not have your own awesome colors and things.
+
+## Stream Overlay
+Ok cool, now how do you see it in stream?
+
+Easy, just add this source to your scene [http://localhost:3022/ui/](http://localhost:3022/ui/) in OBS, SLOBS, xSplit, *OBS, or whatever software you use to stream.
+
+Sorry I don't think this works with Mixer. . .
 
 ## Join Our Discord
 Join the [Discord](https://discord.gg/MJfvjXb)
 
 
 Or pop by when I am [streaming](https://twitch.tv/platypusmuerte), and say hi!
+
+## Awesome Streamers Who Help Me Test Things Out
+* [https://twitch.tv/BallzzPTA](https://twitch.tv/BallzzPTA)
+* [https://twitch.tv/GamerSaSsS](https://twitch.tv/GamerSaSsS)
+
+I'd LOVE to see what you do with your credits. Let me know!
