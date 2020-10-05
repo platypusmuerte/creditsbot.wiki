@@ -1,3 +1,6 @@
+## Default Port
+The default port is 3022
+
 The app allows for a few custom parameters via the command line.
 
 ### Change the port that the app listens on
