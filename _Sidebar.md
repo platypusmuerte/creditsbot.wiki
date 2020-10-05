@@ -2,6 +2,7 @@
 * [[Getting Started|Home]]
 * [[Stream Events|Stream-Events]]
 * [[Viewer Commands|Viewer-Commands]]
+* [[Overlay|The-Overlay]]
 ## Data
 * [[Backups|Backups]]
 * [[Blacklist|Using-The-Blacklist]]
