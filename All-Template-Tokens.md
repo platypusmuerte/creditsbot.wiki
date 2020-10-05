@@ -5,7 +5,7 @@ This token is replaced at run time, with the title text of the section it is in.
 ***{{{contentDivider}}}***  
 This token is replaced at run time with the contents of the "contentDivider" template.  
 
-## Data Driven Section Tokens
+## Data Driven Section Tokens  
 ***{{{SECTIONNAME}}}***  
 These tokens are replaced with the rolled up HTML of each sections wrapper and inner templates.  
 For a section, each view name is wrapped with the inner template, and that entire group is wrapped with the wrapper template, then this full list of viewer info is placed inside the token above.  
