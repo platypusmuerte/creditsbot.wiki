@@ -26,3 +26,22 @@ Seriously, have fun poking around in it and use it as you see fit. No restrictio
 
 ## Start Setting Things Up
 Visit [http://localhost:3022/ui/](http://localhost:3022/ui/) to start using it, and get things setup. It works out of the box, but will not have your own awesome colors and things.
+
+## Stream Overlay
+Ok cool, now how do you see it in stream?
+
+Easy, just add this source to your scene [http://localhost:3022/ui/](http://localhost:3022/ui/) in OBS, SLOBS, xSplit, *OBS, or whatever software you use to stream.
+
+Sorry I don't think this works with Mixer. . .
+
+## Join Our Discord
+Join the [Discord](https://discord.gg/MJfvjXb)
+
+
+Or pop by when I am [streaming](https://twitch.tv/platypusmuerte), and say hi!
+
+## Awesome Streamers Who Use and Help Me Test Things Out
+* [BallzzPTA](https://twitch.tv/BallzzPTA)
+* [GamerSaSsS](https://twitch.tv/GamerSaSsS)
+
+I'd LOVE to see what you do with your credits. Let me know!
