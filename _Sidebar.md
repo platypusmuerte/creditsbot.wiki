@@ -1,9 +1,5 @@
 ## Home
 * [[Getting Started|Getting-Started]]
-## Use With Stream Bots
-* [[Firebot|Using-Firebot]]
-* [[Mix It Up|Using Mix-It-Up]]
-* [[Other|Using-Other-Bots]]
 ## Data
 * [[Backups|Backups]]
 * [[Blacklist|Using-The-Blacklist]]
@@ -24,3 +20,7 @@
 * [[Template Tokens|All-Template-Tokens]]
 * [[Change Port|CLI-Options]]
 * [[CLI Options|CLI-Options]]
+## Stream Bot Examples
+* [[Firebot|Using-Firebot]]
+* [[Mix It Up|Using Mix-It-Up]]
+* [[Other|Using-Other-Bots]]
