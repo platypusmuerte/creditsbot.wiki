@@ -22,5 +22,5 @@ Available keys:
 * hsubs
 
 ```
-http://localhost:PORT/getall/KEY
+http://localhost:3022/getall/KEY
 ```
