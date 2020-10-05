@@ -1,15 +1,15 @@
 ## Template Colors
 
-![](https://cdn.discordapp.com/attachments/762503774744608820/762504205331464232/unknown.png)
+[[/assets/images/colors_example.png|Template Colors]]
 
 ## BlackList
 
-![](https://cdn.discordapp.com/attachments/762503774744608820/762503935318949899/unknown.png)
+[[/assets/images/blacklist_example.png|Blacklist]]
 
 ## Sorting Sections
 
-![](https://cdn.discordapp.com/attachments/762503774744608820/762504549641617419/unknown.png)
+[[/assets/images/sorting_example.png|Sorting Sections]]
 
 ## Edit Sections
 
-![](https://cdn.discordapp.com/attachments/762503774744608820/762504473779109898/unknown.png)
+[[/assets/images/editor_example.png|Editing Templates]]
