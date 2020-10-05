@@ -3,6 +3,8 @@
 * [[Stream Events|Stream-Events]]
 * [[Viewer Commands|Viewer-Commands]]
 * [[Overlay|The-Overlay]]
+## Tips & Tricks
+* [[Alternating Title Icons|Alternating-Title-Icons]]
 ## Data
 * [[Backups|Backups]]
 * [[Blacklist|Using-The-Blacklist]]
@@ -29,5 +31,3 @@
 * [[Firebot|Using-Firebot]]
 * [[Mix It Up|Using Mix-It-Up]]
 * [[Other|Using-Other-Bots]]
-## Tips & Tricks
-* [[Alternating Title Icons|Alternating-Title-Icons]]
