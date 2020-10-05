@@ -1,6 +1,3 @@
-## Let Users Check Their Data
-During the stream there are calls you can make, and associate to chat bot commands.
-
 ## User Data For Current Stream or Historical
 Create a command in your chat bot, have it call `http://localhost:(YOURPORT)/:key/(username)` and it will respond with that users count for that database.
 
