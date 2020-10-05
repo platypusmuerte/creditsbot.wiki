@@ -29,3 +29,5 @@
 * [[Firebot|Using-Firebot]]
 * [[Mix It Up|Using Mix-It-Up]]
 * [[Other|Using-Other-Bots]]
+## Tips & Tricks
+* [[Alternating Title Icons|Alternating-Title-Icons]]
