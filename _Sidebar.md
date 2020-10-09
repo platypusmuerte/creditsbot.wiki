@@ -33,3 +33,5 @@
 * [[Firebot|Using-Firebot]]
 * [[Mix It Up|Using Mix-It-Up]]
 * [[Other|Using-Other-Bots]]
+## Updates
+* [[Latest Updates|Latest-Updates]]
