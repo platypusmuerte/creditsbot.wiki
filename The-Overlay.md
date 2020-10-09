@@ -1,6 +1,10 @@
-## Add The Credits To Your Stream
+## Stream Overlay
 The overlay can be viewed at 
 ```
-http://localhost:3022/credits
+http://localhost:3022/overlay/
 ```
-Simply show and hide the source in your stream software to show and restart the credits.
+Simply add this as a source in your stream software.
+
+## Features
+The overlay currently is used for
+* Twitter events
