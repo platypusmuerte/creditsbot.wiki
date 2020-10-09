@@ -2,7 +2,8 @@
 * [[Getting Started|Home]]
 * [[Stream Events|Stream-Events]]
 * [[Viewer Commands|Viewer-Commands]]
-* [[Overlay|The-Overlay]]
+* [[View the Credits|The-Credits]]
+* [[The Overlay|The-Overlay]]
 * [[Screenshots|Screenshots]]
 ## Tips & Tricks
 * [[Alternating Title Icons|Alternating-Title-Icons]]
