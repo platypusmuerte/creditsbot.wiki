@@ -12,3 +12,18 @@ ex: tweets.mp3
 
 **Volume**  
 Adjust the volume of the sound using the slider.
+
+## Template
+**Seconds**  
+The amount of time the alert stays on screen.  
+
+**Animations**  
+Set the entrance, visible, and exit animations as well as where on the screen it will be positioned.
+
+Future versions will have more positioning options, but for now you can easily override any settings using the CSS.
+
+**Template**  
+The HTML of the alert. The token `{{{tweeter}}}` will be replaced with the Twitter account name of the user who used the hashtag you are watching for.
+
+**CSS**  
+Customize any CSS regarding the template here.
