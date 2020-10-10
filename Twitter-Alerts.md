@@ -31,8 +31,10 @@ Customize any CSS regarding the template here.
 ## API Keys
 Enter your API keys and secrets in the fields. These keys are required in order to use the Twitter API. The next sections explains how to create a Twitter dev account. Its super easy.
 
-## How To Get A Twitter Dev Account
+# How To Get A Twitter Dev Account
 The Twitter API requires a dev account in order to get API keys, that are used to query Twitter for data.
+
+You need your own account, because Twitters latest restrictions make it such that if I create a set of tokens for everyone to use, we would exceed the limitations quickly. However, a single user would need to work hard to exceed 500,000 Twitter pulls a month, right?
 
 **Step 1**  
 Visit [Twitters Developer Portal](https://developer.twitter.com/en/apply-for-access) and click Apply for a developer account.
