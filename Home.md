@@ -3,6 +3,8 @@ Welcome to Platys Credits Bot Wiki
 ## What Is This Thing?
 This is a little app that sits off to the side, and stores event data from your stream to show as a credits roll at the end.
 
+See how the end result can look on [YouTube.com/PlatypusMuerte](https://www.youtube.com/watch?v=t9TZtC2cQn0)
+
 It does not require a specific stream bot, but instead lets you send messages to it your current stream bot. As long as it can send web requests, it should work just fine.
 
 See [[some screenshots|screenshots]]
