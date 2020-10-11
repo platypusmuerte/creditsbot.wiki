@@ -1,9 +1,18 @@
-## Latest Updates for Version 2.2.0
+## Latest Changes for Version 2.2.1
+**Enahncements**  
+* Websocket for overlay handles initial connections better
+* Added a test button for Twitter overlay
+* Updated patch process, to incrementally handle updates. May require app to be restarted between each update due to pre/post startup changes to databases.
+
+**Fixes**  
+* Top 5 Historical StreamLoots was actually showing top 10
+
+## Latest Changes for Version 2.2.0
 **New Features**  
 * Added an overlay for Twitter alerts with sound effects
 * Added Twitter credits templates and databases
 
-## Enhancements
+**Enhancements**  
 * Sort page was updated to make it easier to see more at once.
 
 **Fixes and Things**  
