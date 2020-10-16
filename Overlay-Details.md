@@ -8,6 +8,7 @@ Simply add this as a source in your stream software.
 ## Features
 The overlay currently is used for
 * [[Twitter Alerts|Twitter-Alerts]]
+* [[Scene Transitions|Scene-Transitions]]
 
 ## Available Scripts
 The following are already included in the overlay file and available to your customizations
