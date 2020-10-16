@@ -16,6 +16,7 @@
 * [[Test Data|Using-Test-Data]]
 ## Overlay
 * [[Twitter Alerts|Twitter-Alerts]]
+* [[Scene Transitions|Scene-Transitions]]
 ## Template
 * [[Colors|Template-Colors]]
 * [[Custom CSS|Custom-CSS]]
