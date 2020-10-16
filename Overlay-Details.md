@@ -11,9 +11,9 @@ The overlay currently is used for
 
 ## Available Scripts
 The following are already included in the overlay file and available to your customizations
-* JQuery
-* Animate.css
-* JQueryUI
-* Material-Icons
-* Iconify Icons
-* Howler JS Sound lib
+* [[Animate.css|Animate.css]]
+* [[Howler JS Sound lib|Howler-JS-Sound-Lib]]
+* [[Iconify Icons|Iconify-Icons]]
+* [[JQuery|JQuery]]
+* [[JQueryUI|JQueryUI]]
+* [[Material-Icons|Material-Icons]]
