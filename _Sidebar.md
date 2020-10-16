@@ -33,6 +33,12 @@
 * [[Template Tokens|All-Template-Tokens]]
 * [[Change Port|CLI-Options]]
 * [[CLI Options|CLI-Options]]
+* [[Animate.css|Animate.css]]
+* [[Iconify Icons|Iconify-Icons]]
+* [[JQuery|JQuery]]
+* [[JQueryUI|JQueryUI]]
+* [[Howler Sounds|Howler-JS-Sound-Lib]]
+* [[Material-Icons|Material-Icons]]
 ## Stream Bot Examples
 * [[Firebot|Using-Firebot]]
 * [[Mix It Up|Using Mix-It-Up]]
