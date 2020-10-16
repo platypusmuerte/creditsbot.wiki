@@ -1,3 +1,11 @@
+## Version 2.3.0
+**New Features**
+* Scene transition overlays
+
+**Fixes**  
+* Websocket handles both endpoints better
+* Streamloots tops were just not right
+
 ## Latest Changes for Version 2.2.1
 **Enahncements**  
 * Websocket for overlay handles initial connections better
