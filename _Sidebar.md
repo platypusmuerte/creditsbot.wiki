@@ -3,7 +3,7 @@
 * [[Stream Events|Stream-Events]]
 * [[Viewer Commands|Viewer-Commands]]
 * [[Add the Credits|The-Credits]]
-* [[Add the Overlay|The-Overlay]]
+* [[Overlay Details|Overlay-Details]]
 * [[Screenshots|Screenshots]]
 ## Tips & Tricks
 * [[Alternating Title Icons|Alternating-Title-Icons]]
