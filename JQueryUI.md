@@ -1,0 +1,1 @@
+The [JQueryUI library](https://jqueryui.com/) is already included for you in ***all*** of the overlays.
