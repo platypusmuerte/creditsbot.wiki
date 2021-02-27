@@ -1,3 +1,6 @@
+## Version 2.4.1  
+**New Feature**  
+* [[Timer Bars|Timer-Bars]]  
 ## Version 2.3.0
 **New Features**
 * Scene transition overlays
