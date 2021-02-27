@@ -17,7 +17,7 @@ See [[some screenshots|screenshots]]
 
 ## How To Get It
 ### Download It
-Version 2.4.1 is available [here](/platypusmuerte/creditsbot/wiki/assets/latest/PlatysCreditsBot_2.4.1.zip).
+Version 2.4.2 is available [here](/platypusmuerte/creditsbot/wiki/assets/latest/PlatysCreditsBot_2.4.2.zip).
 
 Extract it to a folder, run the exe, and visit [http://localhost:3022/ui/](http://localhost:3022/ui/).
 
