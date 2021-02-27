@@ -15,6 +15,7 @@
 * [[Manual Entry|Manual-Data-Entry]]
 * [[Test Data|Using-Test-Data]]
 ## Overlay
+* [[Timer Bars|Timer-Bars]]
 * [[Twitter Alerts|Twitter-Alerts]]
 * [[Scene Transitions|Scene-Transitions]]
 ## Template
