@@ -1,4 +1,7 @@
-## Version 2.4.2  
+## Version 2.4.3  
+**Fixes**  
+* Editing timer bars, ID should no longer be editable
+## Version 2.4.0  
 **New Feature**  
 * [[Timer Bars|Timer-Bars]]  
 ## Version 2.3.0
