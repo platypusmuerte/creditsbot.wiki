@@ -1,3 +1,7 @@
+## Version 2.4.4  
+**New Features**  
+* Added ability to remove/decriment a timerbar in overlay  
+
 ## Version 2.4.3  
 **Fixes**  
 * Editing timer bars, ID should no longer be editable
