@@ -30,4 +30,8 @@ For example to move the Timer Bars widget to the right side of the window add th
 ## How To Trigger Timer Bars  
 To trigger a timer bar simply add a web request call to your stream bot using the format below, where {{KEY}} is your unique key for the timer bar you created earlier:
 
-```http://localhost:3022/trigger/timerbars/{{KEY}}```
+```http://localhost:3022/trigger/timerbars/{{KEY}}```  
+
+To remove or decriment a timer in the overlay (cancel a timer or reduce a timer by its base value) use the following URL  
+  
+```http://localhost:3022/remove/timerbars/{{KEY}}```  
