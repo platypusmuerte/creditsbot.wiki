@@ -1,3 +1,6 @@
+## Version 2.5.0  
+**New Feature**  
+* [[Custom Overlay|Custom-Overlay]]  
 ## Version 2.4.4  
 **New Features**  
 * Added ability to remove/decriment a timerbar in overlay  
