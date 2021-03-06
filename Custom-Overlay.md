@@ -42,51 +42,47 @@ var tmp = {
 			this.eventKey = params.eventKey;
 			this.eventType;
 		}
-		
-		// Begin no-edit section
 
-			/**
-			 * Trigger browser refresh of this code
-			 */
-			reInit() {
-				return new Promise((resolve, reject)=>{
-					reInitCustomClass(this.eventKey);
-					
-					resolve();
-				});
-			}
-		
-			/**
-			 * Process calls from bot through overlay script
-			 */
-			run(params) {
-				this.eventType = params.event;
-		
-				return new Promise((resolve, reject)=>{
-		
-					if(params.query.reinit) {
-						return this.reInit();
-					} else {
-						return this.processData(params);
-					}			
-				});
-			}
+		/**
+		 * Trigger browser refresh of this code
+		 */
+		reInit() {
+			return new Promise((resolve, reject)=>{
+				reInitCustomClass(this.eventKey);
+				
+				resolve();
+			});
+		}
 	
-			/**
-			 * Send response back to bot via websocket
-			 */
-			sendResponse(data) {
-				sendResponse({"callback": data, "type": this.eventType, "key": this.eventKey});
-			}
-
-		// end no-edit section
+		/**
+		 * Process calls from bot through overlay script
+		 */
+		run(params) {
+			this.eventType = params.event;
+	
+			return new Promise((resolve, reject)=>{
+	
+				if(params.query.reinit) {
+					return this.reInit();
+				} else {
+					return this.processData(params);
+				}			
+			});
+		}
+	
+		/**
+		 * Send response back to bot via websocket
+		 */
+		sendResponse(data) {
+			sendResponse({"callback": data, "type": this.eventType, "key": this.eventKey});
+		}
 	
 		/**
 		 * Do your overlay things here
-		 * 		params	object
-		 * 				event: string
-		 * 				key: string (reference to this class)
-		 * 				query: object of query paramns passed in url ex: ?param1=string&param2=string
+		 * 		params		object
+		 * 								event: string
+		 * 								key: string (reference to this class)
+		 * 								query: object of query paramns passed in url ex: ?param1=string&param2=string
 		 */
 		processData(params) {
 			console.log(params);
