@@ -24,7 +24,8 @@ The data only exists per session, and is not stored between bot restarts.
 To remove data related to one of your custom keys use the following URL: `http://localhost:3022/customoverlay/{KEY}?remove=1&subkey=yourdatakey` or if you want to remove all the data for this custom overlay use `http://localhost:3022/customoverlay/{KEY}?remove=1`
 
 
-**Example Custom Overlay File**
+**Example Custom Overlay File**  
+Download this file [here](/platypusmuerte/creditsbot/wiki/assets/misc/example1.js)
 ```
 /**
  * Adds a custom class to the overlay widget page
