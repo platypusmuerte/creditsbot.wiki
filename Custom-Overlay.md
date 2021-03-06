@@ -1,4 +1,3 @@
-**work in progress for future version**  
 Custom Overlays are a blank canvas for you to do anything you can think of in an overlay for your stream.
 
 The overlay uses the same path as the [[Twitter Alerts|Twitter-Alerts]] overlay. ( http://localhost:3022/overlay )
